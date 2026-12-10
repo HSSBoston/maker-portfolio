@@ -13,3 +13,5 @@
 (7) [Piano Sound Visualizer:](https://github.com/HSSBoston/piano-vizualizer) A Raspberry Pi-based device that continuously detects piano sounds and visualizes their pitches with 90 LEDs. March 2023. 
 
 (8) [In-piano Humidity Tracker:](https://github.com/HSSBoston/piano-humidity) A Raspberry Pi-based device that monitors humidity inside a piano to help maintain optimal conditions during winter. August 2021. 
+
+(9) [Computerized Origami Models:](https://github.com/HSSBoston/jimmy-in-the-box) Raspberry Pi-based origami models of the James Webb Space Telescope that capture images, track their locations using GPS, and upload the data to a cloud database. October 2021. 
